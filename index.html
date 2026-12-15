@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>APOLLO HQ • O escritório dos seus agentes</title><link rel="icon" href="cesar.png"><link rel="stylesheet" href="estilo.css"><script src="app.js" defer></script><noscript><style>iframe{display:none}</style></noscript></head>
+<body id="inicio">
+<header><a class="brand" href="#inicio"><img src="cesar.png" alt=""> APOLLO HQ</a><nav><a href="#guia">Como funciona</a><a href="#sala">Escritório</a><a href="#salas">Salas</a><a href="#arcanos">Recursos</a><a href="#duvidas">Dúvidas</a></nav><a class="btn mini" href="#instalar">Instalar <span>↗</span></a></header>
+<main><section id="sol"><span id="abrir" style="position:absolute;top:72svh"></span><div class="sky"><div class="clouds"></div><div class="inner">
+<div class="copy"><div class="eyebrow">✦ &nbsp; ESCRITÓRIO VIRTUAL &nbsp; ✦</div>
+<h1 aria-label="APOLLO HQ"><span aria-hidden="true" id="letters">APOLLO</span><b aria-hidden="true">HQ</b></h1>
+<h2>Seus agentes de IA,<br>em <em>um só lugar.</em></h2>
+<p>O APOLLO HQ transforma a atividade dos seus agentes em um escritório em pixel art. Veja quem trabalha, quem espera e quem já terminou.</p>
+<a class="btn" href="#sala">Testar a demonstração <span>↓</span></a><a class="guideLink" href="#guia">Como funciona?</a></div>
+<div class="poster"><div class="orbit"></div><div class="rays"></div>
+<div class="card"><div class="inside"><img src="sala.png" alt="Mapa do escritório em pixel art"><span>APOLLO HQ</span></div><div class="half left"></div><div class="half right"></div><img data-inteiro class="plain" src="sol.svg" alt="Carta do Sol com Apolo, coroa de louros e lira dourada"></div>
+<i class="s1">✦</i><i class="s2">✧</i><i class="s3">✦</i>
+<a href="#sala" class="invitation">Entrar na HQ ↘</a></div></div>
+<a class="hint" href="#sala">↓ &nbsp; Role para abrir a carta</a></div></section>
+<section id="guia"><div class="wrap tour">
+<div><div class="kicker">✦ &nbsp; COMO FUNCIONA</div><h2>Uma manhã<br>na <em>HQ.</em></h2>
+<p>Cada personagem representa um agente de IA. A HQ organiza os registros de atividade para você acompanhar o trabalho sem abrir cada conversa.</p>
+<div class="steps" aria-label="Exemplo de atividade">
+<button type="button" aria-pressed="true"><time>09:00</time> Acompanhe uma tarefa</button>
+<button type="button" aria-pressed="false"><time>09:15</time> Identifique uma espera</button>
+<button type="button" aria-pressed="false"><time>09:30</time> Confira a entrega</button></div></div>
+<div class="screen"><div class="bar"><b>✦ &nbsp; APOLLO HQ</b><span>EXEMPLO</span></div>
+<div class="scene"><img src="sala.png" alt="Mapa da HQ com seis salas: Time Apollo, Diretoria, Pesquisa de Mercado, Audiovisual, Lounge e Cozinha"><span class="flag" style="left:21%;top:51%">Lia &nbsp; ✎</span></div>
+<div class="caption" aria-live="polite"><div class="sprite"></div><div><strong>Lia está escrevendo</strong><div id="story">Na sala do Time Apollo, Lia prepara o texto da campanha. Abra a ficha dela para ver a tarefa e a hora do último registro.</div></div></div></div>
+</div></section>
+<section id="sala"><div class="wrap"><div class="kicker">I &nbsp; / &nbsp; A SALA</div><h2>Quem está por aqui?</h2>
+<p>Escolha Lia, Tom ou Bia e clique em “Simular tarefa”. Cada um tem uma entrega diferente para a campanha do Café Lua. Nenhum pedido sai desta página.</p>
+<iframe title="Demonstração interativa do escritório do Apollo HQ" src="demo/index.html"></iframe>
+<noscript><p>Ative o JavaScript para simular tarefas.</p><img width="100%" src="sala.png" alt="Mapa da HQ com seis salas"></noscript></div></section>
+<section id="salas"><div class="wrap"><div class="kicker">II &nbsp; / &nbsp; AS SALAS</div><h2>Seis salas,<br>um <em>andar só.</em></h2>
+<p>Cada time ganhou a própria sala, com parede, porta e plaquinha. Entre uma tarefa e outra, os personagens saem da mesa, passam pelo corredor e param no bebedouro.</p>
+<div class="vitrine"><figure class="tela"><div class="bar"><b>✦ &nbsp; ESCRITÓRIO</b><span>COMPUTADOR</span></div><img src="salas.png" width="1536" height="875" loading="lazy" alt="Tela do Apollo HQ no computador: mapa com as seis salas e a lista da equipe ao lado"></figure>
+<figure class="celular"><img src="salas-celular.png" width="390" height="844" loading="lazy" alt="Tela do Apollo HQ no celular: mapa das salas com abas Mapa, Equipe e Atividade"><figcaption>No celular</figcaption></figure></div>
+<ul class="mesa" aria-label="As seis salas">
+<li><span>Ⅰ</span><b>Diretoria</b>Mesa de reunião e a liderança reunida.</li>
+<li><span>Ⅱ</span><b>Pesquisa de Mercado</b>Paredes de vidro e janelas para o dia.</li>
+<li><span>Ⅲ</span><b>Time Apollo</b>A sala grande, com as mesas do time.</li>
+<li><span>Ⅳ</span><b>Audiovisual</b>Tapete escuro e luz de estúdio.</li>
+<li><span>Ⅴ</span><b>Lounge</b>Sofás e tapete para a pausa.</li>
+<li><span>Ⅵ</span><b>Cozinha</b>Piso xadrez, geladeira e café.</li></ul>
+<ol class="ronda" aria-label="Um intervalo na HQ"><li><i>⇢</i><b>Levanta</b>O personagem deixa a mesa sem atravessar paredes.</li><li><i>💧</i><b>Bebe água</b>Há um bebedouro em cada sala de time e na cozinha.</li><li><i>⇠</i><b>Volta</b>E retoma o trabalho no mesmo lugar.</li></ol>
+<p class="nota">O movimento é só visual: ele não muda o estado do agente. Para ver todos andando sem esperar, abra a HQ com <code>?vida=demo</code> no fim do endereço.</p></div></section>
+<section id="arcanos"><div class="wrap"><div class="kicker">III &nbsp; / &nbsp; AS CARTAS DA HQ</div><h2>Leia o dia da equipe.</h2><p>Abra uma carta para descobrir o que observar no escritório.</p>
+<div class="deck">
+<details open><summary><span>Ⅰ</span><svg viewBox="0 0 120 100"><path d="M8 40 60 10l52 30v26L60 96 8 66Z" fill="#ffb79d"/><path d="M8 40 60 70l52-30M60 70v26M34 55l52-30M60 40 34 25"/><path d="M84 50Q50 13 84 10Q118 13 84 50" fill="#ffeb92"/><circle cx="84" cy="26" r="6" fill="#341e45"/></svg>O Mapa</summary><p>Encontre cada agente na sala do seu time: Diretoria, Pesquisa de Mercado, Time Apollo ou Audiovisual. Se preferir, escolha o nome na lista da equipe para localizar o personagem.</p></details>
+<details><summary><span>Ⅱ</span><svg viewBox="0 0 120 100"><path d="M22 72Q36 62 34 42Q34 15 60 15T86 42Q84 62 98 72Z" fill="#ffcf54"/><path d="M52 72Q60 98 68 72M20 21 10 38M100 21l10 17M60 6V15"/><path d="M45 42Q45 26 59 26" stroke="white"/></svg>O Chamado</summary><p>Veja quem está esperando uma resposta. Abra a ficha do agente para entender o que depende de você antes de seguir.</p></details>
+<details><summary><span>Ⅲ</span><svg viewBox="0 0 120 100"><circle cx="60" cy="50" r="38" fill="#fff2c7"/><path d="M60 22V50L81 62M12 43Q33-13 92 13M8 22 12 43 31 35"/><circle cx="60" cy="50" r="4" fill="#321839"/></svg>O Tempo</summary><p>Volte ao resumo do dia para rever a sequência de atividades e identificar quando uma espera começou.</p></details>
+</div></div></section>
+<section id="instalar"><div class="wrap"><div class="kicker">IV &nbsp; / &nbsp; INSTALAÇÃO</div><h2>Leve a HQ para o seu PC.</h2>
+<p>A edição Sol roda no Windows com o Node.js 26. São 34 personagens de exemplo em seis salas, um calendário e uma fila local. Seus agentes reais do OpenBot ficam de fora desta edição.</p>
+<div class="installGrid"><div class="box"><div class="sun">✦</div><img src="cesar.png" alt="César"><h3>APOLLO HQ</h3><div>EDIÇÃO SOL &nbsp; · &nbsp; WINDOWS</div>
+<span class="btn" id="baixar" aria-disabled="true" style="opacity:.7;cursor:default">Download em breve</span><small id="peso">O pacote de instalação será liberado na versão final.</small></div>
+<ol><li><h3>Prepare o Windows</h3>Baixe o <a href="https://nodejs.org/download/release/latest-v26.x/" target="_blank" rel="noopener">Node.js 26 ↗</a> e escolha o instalador .msi para o seu computador. Se já usa a versão 26, pule esta etapa.</li>
+<li><h3>Extraia o ZIP</h3>Use “Extrair tudo” e abra a pasta <b>plataforma</b>. Mantenha todos os arquivos juntos.</li>
+<li><h3>Abra o escritório</h3>Dê dois cliques em <b>Abrir Apollo HQ.cmd</b>. Mantenha a janela aberta. Se o navegador não abrir, acesse <code>http://127.0.0.1:8792/</code>. Para encerrar, pressione Ctrl+C na janela.</li></ol></div>
+</div></section>
+<section id="duvidas"><div class="wrap"><div class="kicker">V &nbsp; / &nbsp; DÚVIDAS</div><h2>Antes de entrar…</h2>
+<details><summary>A HQ executa as tarefas dos agentes?</summary><p>Ela mostra a atividade registrada. A demonstração deste site simula as entregas. Na edição Sol, o Terminal guarda seus pedidos em uma fila manual, sem executar comandos nem avisar um agente externo.</p></details>
+<details><summary>Como faço o primeiro registro?</summary><p>Na HQ instalada, abra Calendário. Em “Importar eventos (CSV)”, baixe o modelo de planilha. Preencha uma linha com o agente, o horário e o estado. Use “Conferir arquivo” e revise antes de confirmar. O registro aparecerá como manual.</p></details>
+<details><summary>Onde ficam meus dados e a credencial?</summary><p>Na pasta <code>%LOCALAPPDATA%\Apollo HQ Sol\data</code> do Windows. Para salvar projetos ou importar eventos, use o conteúdo de <code>hq-owner.token</code> apenas no campo “Credencial local” da sua instalação. Não compartilhe esse arquivo.</p></details>
+<details><summary>Já uso a HQ Nova. O que muda?</summary><p>A edição Sol tem pasta e endereço próprios. Ela não importa o histórico da Nova e não substitui seu escritório atual. A sincronização da sua equipe continua na Nova.</p></details>
+<details><summary>Por que os personagens andam pelo escritório?</summary><p>É a vida da HQ: de tempos em tempos, um personagem vai ao bebedouro da sala ou passa pelo corredor e volta para a mesa. Isso é só animação e não altera o estado do agente. Quem prefere menos movimento pode ativar “reduzir movimento” no Windows; para ver a animação de uma vez, use <code>http://127.0.0.1:8792/?vida=demo</code>.</p></details>
+<details><summary>Preciso deixar o navegador aberto?</summary><p>Você pode fechar a aba e voltar ao endereço local. O servidor funciona enquanto a janela de inicialização continuar aberta. Se a fechar, execute o mesmo arquivo novamente.</p></details></div></section>
+<footer><img src="cesar.png" alt="César, o gato de louros"><h2>Volte à sala com César.</h2><a class="btn" href="#sala">Experimentar a HQ <span>↑</span></a><small>APOLLO HQ &nbsp; ✦ &nbsp; Site conceito &nbsp; · &nbsp; Demonstração fictícia</small></footer><img hidden alt="" id="char-lia" src="lia.png"><img hidden alt="" id="char-tom" src="tom.png"><img hidden alt="" id="char-bia" src="bia.png"></main></body></html>
